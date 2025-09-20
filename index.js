@@ -1,0 +1,3 @@
+DOMContentLoadedevent
+document.getElementsById()
+getRandomcolor()
